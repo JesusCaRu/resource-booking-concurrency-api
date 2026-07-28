@@ -1,0 +1,30 @@
+services:
+  app:
+    restart: always
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 512M
+        reservations:
+          cpus: "0.25"
+          memory: 256M
+
+  postgres:
+    restart: always
+    ports: [] # Hide DB port in production (accessible only inside Docker network)
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 512M
+
+  rabbitmq:
+    restart: always
+    ports:
+      - "15672:15672" # Keep management dashboard open or restrict via reverse proxy
+    deploy:
+      resources:
+        limits:
+          cpus: "0.5"
+          memory: 256M

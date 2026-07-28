@@ -1,0 +1,36 @@
+# Compiled Java Output & Build Directories
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.rar
+
+# Maven Wrapper binaries downloaded dynamically
+.mvn/apache-maven-*/
+
+# Environment variables & Secrets
+.env
+
+# IDE & Editor Files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+*.factorypath
+
+# OS Generated Files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary & Test Execution Scratch Files
+login.json
+*.ps1
+!mvnw.ps1
+
+# Log Files
+*.log
+logs/

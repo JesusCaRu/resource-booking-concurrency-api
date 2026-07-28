@@ -1,0 +1,13 @@
+# .dockerignore
+target/
+.git/
+.gitignore
+.env
+.env.*
+*.log
+Dockerfile*
+docker-compose*.yml
+README.md
+docs/
+.agents/
+skills-lock.json

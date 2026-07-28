@@ -1,0 +1,31 @@
+spring:
+  application:
+    name: resource-booking-api
+  profiles:
+    active: dev
+
+server:
+  port: 8080
+  servlet:
+    context-path: /
+
+# Security JWT configuration
+app:
+  jwt:
+    secret: 404E635266556A586E3272357538782F413F4428472B4B6250645367566B5970
+    expiration-ms: 86400000 # 24 horas
+
+# RabbitMQ queues and exchange configuration
+messaging:
+  rabbitmq:
+    exchange: reservation.exchange
+    queue: reservation.confirmation.queue
+    routing-key: reservation.confirmed
+
+# OpenAPI / Swagger UI configuration
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    operations-sorter: method
